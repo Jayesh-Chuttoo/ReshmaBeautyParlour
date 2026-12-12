@@ -36,6 +36,16 @@ $gallery = [
         'title' => 'Keratin Gloss Treatment',
         'category' => 'Hair Care',
         'image' => 'gallery4.jpg'
+    ],
+    [
+        'title' => 'Keratin Gloss Treatment',
+        'category' => 'Hair Care',
+        'image' => 'gallery4.jpg'
+    ],
+    [
+        'title' => 'Keratin Gloss Treatment',
+        'category' => 'Hair Care',
+        'image' => 'gallery4.jpg'
     ]
 ];
 

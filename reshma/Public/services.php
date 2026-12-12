@@ -76,13 +76,10 @@ $services = getAllServices($pdo);
     <div class="services-top-action" style="margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
         <div>
             <h1 class="services-title">Available Services</h1>
-            <p class="services-header-text">Choose a service below or book a general appointment.</p>
+            <!-- <p class="services-header-text">Choose a service below or book a general appointment.</p> -->
         </div>
-        <button class="btn" style="width: auto; flex-shrink: 0;" onclick="openBookingModal('General Appointment', 0)">Book Appointment</button>
-    </div>
-
-    <!-- <h1>Our Services</h1>
-    <p style="color: var(--text-muted); margin-top: 0.5rem;">Discover our range of premium beauty treatments.</p> -->
+        <!-- <button class="btn" style="width: auto; flex-shrink: 0;" onclick="openBookingModal('General Appointment', 0)">Book Appointment</button> -->
+    </div>  
 
     <!-- Services Grid (Browsing works freely for everyone) -->
     <div class="grid">

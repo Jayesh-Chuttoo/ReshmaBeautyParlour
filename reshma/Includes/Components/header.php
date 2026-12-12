@@ -15,7 +15,7 @@ $faviconDataUri = $logoSvg !== '' ? 'data:image/svg+xml;base64,' . base64_encode
 $navItems = [
     ['url' => 'index.php', 'label' => 'Portfolio'],
     ['url' => 'services.php', 'label' => 'Services'],
-    ['url' => 'shop.php', 'label' => 'Shop'],
+    // ['url' => 'shop.php', 'label' => 'Shop'],
 ];
 
 if ($isLoggedIn) {
@@ -27,7 +27,7 @@ $navItems[] = ['url' => 'contact.php', 'label' => 'Contact Us'];
 if ($isLoggedIn) {
     $navItems[] = ['url' => 'profile.php', 'label' => 'Profile'];
 } else {
-    $navItems[] = ['url' => 'login.php', 'label' => 'Login'];
+    // $navItems[] = ['url' => 'login.php', 'label' => 'Login'];
 }
 ?>
 <!DOCTYPE html>
