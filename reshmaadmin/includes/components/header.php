@@ -19,7 +19,7 @@ if (!isset($_SESSION['user_id']) || !in_array($_SESSION['role'] ?? '', ['admin',
     <link rel="stylesheet" href="../public/assets/css/style.css">
     <!-- Dynamically load Page Specific CSS if set -->
     <?php if (isset($pageCss) && !empty($pageCss)): ?>
-        <link rel="stylesheet" href="../../public/a/css/<?php echo htmlspecialchars($pageCss, ENT_QUOTES, 'UTF-8'); ?>">
+        <link rel="stylesheet" href="css/<?php echo htmlspecialchars($pageCss, ENT_QUOTES, 'UTF-8'); ?>">
     <?php endif; ?>
 </head>
 
